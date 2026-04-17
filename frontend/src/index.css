@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  background-color: #121212;
+  color: white;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.spice-gradient {
+  background: linear-gradient(135deg, #8B0000 0%, #FF9933 100%);
+}
+
+.spice-text-gradient {
+  background: linear-gradient(to right, #FF9933, #FFCC33);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
